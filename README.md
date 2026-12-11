@@ -20,6 +20,26 @@ A Django REST Framework application for managing money transfers. The system use
 - PostgreSQL 16
 - Docker and Docker Compose
 
+## Development Focus and Rationale
+
+### Primary Focus: Web Development
+
+I chose to focus primarily on **Web Development**, specifically building a simple React application that integrates with the Django REST Framework API.
+
+My objective was to demonstrate how the backend functionality could be accessed through a practical and user-friendly interface rather than relying solely on API requests.
+
+The web application supports:
+- Creating new money transfers.
+- Viewing individual transfer details.
+- Viewing customer transaction history using a customer ID filter.
+- Cancelling pending transfers.
+- Displaying transaction statistics, including total, pending and paid transfers.
+- Switching between light and dark themes.
+
+I chose this area because it aligns with my Software Engineering background and experience in frontend development and API integration. It also allowed me to demonstrate how backend services can be connected to a functional user interface.
+
+
+
 ## Getting Started
 
 ### Prerequisites
